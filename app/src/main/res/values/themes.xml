@@ -1,0 +1,14 @@
+<resources>
+
+    <style name="Base.Theme.RedZapp" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Corrige a barra roxa -->
+        <item name="android:statusBarColor">#172133</item>
+        <!-- Ícones claros, já que fundo é escuro -->
+        <item name="android:windowLightStatusBar">false</item>
+
+    </style>
+
+    <style name="Theme.RedZapp" parent="Base.Theme.RedZapp" />
+
+</resources>

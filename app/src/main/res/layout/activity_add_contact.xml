@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <!-- Banner topo -->
+        <TextView
+            android:id="@+id/tvBanner"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/bg_gradient"
+            android:text="Contatos"
+            android:layout_marginBottom="45dp"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingLeft="10dp"/>
+
+
+        <EditText android:id="@+id/edtName" android:hint="Nome" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/edtPhonePersonal" android:hint="Telefone pessoal" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/edtPhoneWork" android:hint="Telefone trabalho" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/edtEmailPersonal" android:hint="E-mail pessoal" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/edtEmailWork" android:hint="E-mail trabalho" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/edtLinkedin" android:hint="LinkedIn" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/edtFacebook" android:hint="Facebook" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/edtTelegram" android:hint="Telegram" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/edtDescription"
+            android:hint="Descrição"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:gravity="top"
+            android:inputType="textMultiLine"/>
+
+        <Button
+            android:id="@+id/btnSave"
+            android:text="Salvar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+</ScrollView>

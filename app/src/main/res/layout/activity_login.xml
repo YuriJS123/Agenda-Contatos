@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <!-- Círculo azul -->
+
+    <!-- Círculo roxo -->
+
+    <ImageView
+        android:id="@+id/circleBlue"
+        android:layout_width="800dp"
+        android:layout_height="100dp"
+        android:layout_alignParentBottom="true"
+
+        android:layout_marginTop="780dp"
+        android:layout_marginBottom="-5dp"
+        android:alpha="0.1"
+        android:src="@drawable/circle_primary" />
+
+    <ImageView
+        android:id="@+id/circlePurple"
+        android:layout_width="800dp"
+        android:layout_height="150dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="-60dp"
+
+        android:src="@drawable/circle_purple"
+        android:alpha="0.1"/>
+
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/imgTopo"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/redzapplogo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="70dp" />
+
+    <!-- Card -->
+    <LinearLayout
+        android:id="@+id/cardLogin"
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:padding="32dp"
+        android:gravity="center"
+        android:background="@drawable/rounded_card"
+        android:alpha="0.90"
+        android:elevation="10dp"
+        android:clipToOutline="true">
+
+        <TextView
+            android:id="@+id/tvLoginTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bem-vindo"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="28dp" />
+
+        <!-- Input Email -->
+        <EditText
+            android:id="@+id/edtEmail"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Email"
+            android:paddingHorizontal="16dp"
+            android:background="@drawable/input_background"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8892A0"
+            android:layout_marginBottom="16dp"
+            android:drawableLeft="@drawable/ic_mail"
+            android:drawablePadding="12dp" />
+
+        <!-- Input Senha -->
+        <EditText
+            android:id="@+id/edtSenha"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Senha"
+            android:paddingHorizontal="16dp"
+            android:background="@drawable/input_background"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8892A0"
+            android:layout_marginBottom="24dp"
+            android:drawableLeft="@drawable/ic_lock"
+            android:drawablePadding="12dp"
+            android:inputType="textPassword" />
+
+        <!-- Botão Login -->
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Entrar"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#3959EA"
+            android:elevation="6dp" />
+
+        <!-- Botão Registrar -->
+        <Button
+            android:id="@+id/btnRegistrar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Registrar"
+            android:layout_marginTop="16dp"/>
+
+
+
+
+    </LinearLayout>
+
+</RelativeLayout>
